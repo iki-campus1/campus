@@ -1,191 +1,165 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" id="html-root">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IKI Campus - بوابتك الشاملة لدراسة اللغة والدراسة في ألمانيا</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="IKI CAMPUS - الدليل الشامل للدراسة في ألمانيا، السنة التحضيرية Studienkolleg، والحساب البنكي المجمد.">
     
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "IKI CAMPUS",
+      "url": "https://github.com/iki-campus",
+      "telephone": "+212661862506",
+      "email": "ikipas@outlook.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Fez",
+        "addressCountry": "MA"
+      }
+    }
+    </script>
+
+    <title>IKI CAMPUS | الدليل الشامل للدراسة في ألمانيا</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Inter', sans-serif;
+        :root {
+            --primary-color: #0f172a;
+            --secondary-color: #d4af37; /* لون مميز من العلم الألماني */
+            --bg-color: #0b1329;
+            --text-color: #cbd5e1;
+            --card-bg: #131d35;
+            --border-color: #1e293b;
         }
-        body {
-            background-color: #0f172a;
-            color: #f8fafc;
-            line-height: 1.7;
+        .dark-mode {
+            --primary-color: #f8fafc;
+            --secondary-color: #facc15;
+            --bg-color: #0f172a;
+            --text-color: #cbd5e1;
+            --card-bg: #1e293b;
+            --border-color: #334155;
         }
-
-        /* الهيدر أو القسم الرئيسي */
-        .germany-hero {
-            padding: 80px 5%;
-            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
-            border-bottom: 2px solid #3b82f6;
-            text-align: center;
-        }
-        .germany-hero h1 {
-            font-size: 2.5rem;
-            font-weight: 800;
-            color: #ffffff;
-            margin-bottom: 20px;
-        }
-        .germany-hero h1 span {
-            color: #3b82f6;
-        }
-        .germany-hero p {
-            max-width: 700px;
-            margin: 0 auto 30px auto;
-            color: #94a3b8;
-            font-size: 1.1rem;
-        }
-
-        /* شبكة المعاهد والامتحانات */
-        .institutes-section {
-            padding: 60px 5%;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .section-header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-        .section-header h2 {
-            font-size: 2rem;
-            color: #ffffff;
-            font-weight: 700;
-        }
-        .cards-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 25px;
-        }
-        .institute-card {
-            background-color: #1e293b;
-            border: 1px solid #334155;
-            border-radius: 12px;
-            padding: 30px;
-            transition: transform 0.3s ease, border-color 0.3s ease;
-        }
-        .institute-card:hover {
-            transform: translateY(-5px);
-            border-color: #3b82f6;
-        }
-        .institute-card h3 {
-            font-size: 1.4rem;
-            color: #3b82f6;
-            margin-bottom: 15px;
-            font-weight: 700;
-        }
-        .institute-card p {
-            color: #cbd5e1;
-            font-size: 0.95rem;
-            margin-bottom: 20px;
-        }
-        .badge-list {
-            list-style: none;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-        .badge-list li {
-            background-color: rgba(59, 130, 246, 0.1);
-            color: #60a5fa;
-            padding: 5px 12px;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            border: 1px solid rgba(59, 130, 246, 0.2);
-        }
-
-        /* زر الإجراء */
-        .cta-box {
-            text-align: center;
-            padding: 50px 20px;
-        }
-        .btn-primary {
-            display: inline-block;
-            background-color: #3b82f6;
-            color: #ffffff;
-            padding: 14px 35px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 1rem;
-            transition: background-color 0.2s, box-shadow 0.2s;
-            box-shadow: 0 4px 14px rgba(59, 130, 246, 0.4);
-        }
-        .btn-primary:hover {
-            background-color: #2563eb;
-        }
-
-        @media (max-width: 768px) {
-            .germany-hero h1 {
-                font-size: 2rem;
-            }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; transition: background-color 0.3s, color 0.3s; }
+        body { background-color: var(--bg-color); color: var(--text-color); line-height: 1.7; overflow-x: hidden; text-align: center; }
+        .container { width: 92%; max-width: 1200px; margin: 0 auto; }
+        header { background-color: var(--card-bg); position: sticky; top: 0; z-index: 1000; padding: 10px 0; border-bottom: 1px solid var(--border-color); }
+        header .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo-box { display: flex; align-items: center; gap: 8px; text-decoration: none; }
+        .logo-box img { height: 35px; width: auto; }
+        .logo-box span { font-size: 1.2rem; font-weight: 800; color: var(--secondary-color); }
+        .header-actions { display: flex; align-items: center; gap: 8px; }
+        .lang-select { background-color: var(--card-bg); color: var(--text-color); border: 1px solid var(--border-color); padding: 5px 6px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; }
+        .icon-btn { background: none; border: 1px solid var(--border-color); color: var(--text-color); padding: 6px 9px; border-radius: 6px; cursor: pointer; }
+        .hero { padding: 45px 0 25px; }
+        .hero h1 { font-size: 1.7rem; font-weight: 800; color: #ffffff; margin-bottom: 12px; }
+        .hero p { font-size: 0.9rem; max-width: 700px; margin: 0 auto 20px; color: #94a3b8; }
+        .btn-main { background-color: #d4af37; color: #0f172a; padding: 10px 24px; border-radius: 8px; text-decoration: none; font-weight: 700; display: inline-block; box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3); }
+        .btn-main:hover { background-color: #b4941f; color: #fff; }
+        .section-title { font-size: 1.35rem; color: #ffffff; margin: 35px 0 20px; font-weight: 700; }
+        .cards-grid { display: grid; grid-template-columns: 1fr; gap: 20px; margin-bottom: 25px; }
+        .info-card { background-color: var(--card-bg); border: 1px solid var(--border-color); border-top: 4px solid #ffcc00; border-radius: 12px; padding: 24px 20px; text-align: right; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .info-card h3 { font-size: 1.1rem; color: #facc15; margin-bottom: 12px; text-align: center; font-weight: 700; }
+        .info-card p { font-size: 0.88rem; color: #94a3b8; line-height: 1.8; margin-bottom: 15px; }
+        .card-tags { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+        .tag { background-color: #1e293b; color: #fef08a; padding: 5px 12px; border-radius: 20px; font-size: 0.78rem; font-weight: 600; border: 1px solid #334155; }
+        .bottom-action { margin: 25px 0 40px; }
+        .whatsapp-float { position: fixed; bottom: 20px; left: 20px; background-color: #25d366; color: white; width: 50px; height: 50px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 1.6rem; z-index: 100; text-decoration: none; }
+        footer { background-color: var(--card-bg); border-top: 1px solid var(--border-color); padding: 20px 0; text-align: center; }
+        footer p { color: var(--text-color); font-size: 0.85rem; }
+        @media (min-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .cards-grid { grid-template-columns: repeat(3, 1fr); gap: 25px; }
         }
     </style>
 </head>
-<body>
+<body id="body-content">
+    <header>
+        <div class="container">
+            <a href="#" class="logo-box"><img src="logo.svg" alt="IKI CAMPUS" onerror="this.style.display='none'"><span>IKI CAMPUS</span></a>
+            <div class="header-actions">
+                <select id="langSelect" class="lang-select" onchange="changeLanguage(this.value)">
+                    <option value="ar">العربية</option>
+                    <option value="fr">Français</option>
+                    <option value="en">English</option>
+                </select>
+                <button class="icon-btn" onclick="toggleDark()"><i class="fas fa-moon" id="darkIcon"></i></button>
+            </div>
+        </div>
+    </header>
 
-    <!-- قسم مقدمة ألمانيا -->
-    <section class="germany-hero">
-        <h1>حقق حلمك وادرس في <span>ألمانيا</span> باحترافية</h1>
-        <p>نحن نرافقك خطوة بخطوة من إتقان اللغة الألمانية واجتياز الامتحانات الرسمية، وصولاً إلى القبول الجامعي في أقوى التخصصات الألمانية.</p>
-        <a href="#contact" class="btn-primary">ابدأ مسارك الآن</a>
+    <section class="hero" data-aos="fade-in">
+        <div class="container">
+            <h1 data-en="Achieve your dream and study in Germany professionally" data-fr="Réalisez votre rêve et étudiez en Allemagne" data-ar="حقق حلمك وادرس في ألمانيا باحترافية">حقق حلمك وادرس في ألمانيا باحترافية</h1>
+            <p data-en="We guide you through ÖSD/TestDaF language certificates, Studienkolleg prep, and blocked account setup." data-fr="Nous vous guidons pour les certificats ÖSD/TestDaF, Studienkolleg et compte bloqué." data-ar="نواكبك للحصول على شهادات اللغة (ÖSD/TestDaF)، التحضير للسنة التحضيرية Studienkolleg وتوجيهات الحساب البنكي المجمد.">نواكبك للحصول على شهادات اللغة (ÖSD/TestDaF)، التحضير للسنة التحضيرية Studienkolleg وتوجيهات الحساب البنكي المجمد.</p>
+            <a href="contact.html" class="btn-main" data-en="Start your path now" data-fr="Commencez maintenant" data-ar="ابدأ مسارك الآن">ابدأ مسارك الآن</a>
+        </div>
     </section>
 
-    <!-- قسم المعاهد والامتحانات المعتمدة -->
-    <section class="institutes-section">
-        <div class="section-header">
-            <h2>المعاهد والشهادات الرسمية المعترف بها في ألمانيا</h2>
-        </div>
-        
+    <div class="container">
+        <h2 class="section-title" data-en="Study Pathways and Requirements in Germany" data-fr="Voies d'études et conditions en Allemagne" data-ar="مسارات الدراسة والشروط في ألمانيا">مسارات الدراسة والشروط في ألمانيا</h2>
         <div class="cards-grid">
-            <!-- معهد جوته -->
-            <div class="institute-card">
-                <h3>Goethe-Institut</h3>
-                <p>المرجع الأول عالمياً لتعلم اللغات وتقييمها. شهادات معهد جوته معترف بها بلا استثناء في جميع الجامعات والسارات الألمانية.</p>
-                <ul class="badge-list">
-                    <li>مستوى B1 / B2</li>
-                    <li>مستوى C1 (Hochschule)</li>
-                    <li>اعتراف دولي واسع</li>
-                </ul>
+            <div class="info-card" data-aos="fade-up" data-aos-delay="100">
+                <h3 data-en="German Language (ÖSD / TestDaF)" data-fr="Langue Allemande (ÖSD / TestDaF)" data-ar="اللغة الألمانية (ÖSD / TestDaF)">اللغة الألمانية (ÖSD / TestDaF)</h3>
+                <p data-en="Preparation strategies for recognized German proficiency exams required by German universities for enrollment." data-fr="Stratégies de préparation aux examens d'allemand reconnus par les universités allemandes." data-ar="برامج تحضير مركزة لاجتياز اختبارات الكفاءة اللغوية المعتمدة (ÖSD B1/B2 أو TestDaF) للولوج الجامعي.">برامج تحضير مركزة لاجتياز اختبارات الكفاءة اللغوية المعتمدة (ÖSD B1/B2 أو TestDaF) للولوج الجامعي.</p>
+                <div class="card-tags">
+                    <span class="tag">ÖSD Exam Prep</span>
+                    <span class="tag">TestDaF / DSH</span>
+                    <span class="tag">University Admission</span>
+                </div>
             </div>
-
-            <!-- امتحانات ÖSD -->
-            <div class="institute-card">
-                <h3>ÖSD (Österreichisches Sprachdiplom Deutsch)</h3>
-                <p>دبلوم اللغة الألمانية النمساوي، وهو شهادة دولية معتمدة رسمياً ومكافئة تماماً لشهادات جوته ومعترف بها في المؤسسات الألمانية.</p>
-                <ul class="badge-list">
-                    <li>امتحانات مرنة</li>
-                    <li>معتمد في الجامعات</li>
-                    <li>شهادة معترف بها عالمياً</li>
-                </ul>
+            <div class="info-card" data-aos="fade-up" data-aos-delay="200">
+                <h3 data-en="Studienkolleg (Foundation Year)" data-fr="Studienkolleg (Année Préparatoire)" data-ar="السنة التحضيرية Studienkolleg">السنة التحضيرية Studienkolleg</h3>
+                <p data-en="Guidance for entrance exam (Aufnahmeprüfung) preparation and application processes for technical and medical tracks." data-fr="Accompagnement pour l'examen d'entrée (Aufnahmeprüfung) et filières T-Kurs/M-Kurs." data-ar="مواكبة لاجتياز امتحان القبول (Aufnahmeprüfung) والالتحاق بمختلف المسارات التخصصية (T-Kurs, M-Kurs, W-Kurs).">مواكبة لاجتياز امتحان القبول (Aufnahmeprüfung) والالتحاق بمختلف المسارات التخصصية (T-Kurs, M-Kurs, W-Kurs).</p>
+                <div class="card-tags">
+                    <span class="tag">Aufnahmeprüfung</span>
+                    <span class="tag">T-Kurs / M-Kurs</span>
+                    <span class="tag">Public Higher Ed</span>
+                </div>
             </div>
-
-            <!-- اختبار TestDaF -->
-            <div class="institute-card">
-                <h3>TestDaF & DSH</h3>
-                <p>الاختباران الأساسيان للطلاب الراغبين في متابعة دراستهم الجامعية باللغة الألمانية داخل ألمانيا، ويقيسان القدرات اللغوية الأكاديمية بدقة.</p>
-                <ul class="badge-list">
-                    <li>متطلبات القبول الجامعي</li>
-                    <li>تركيز أكاديمي</li>
-                    <li>مستويات TDN 3 إلى TDN 5</li>
-                </ul>
+            <div class="info-card" data-aos="fade-up" data-aos-delay="300">
+                <h3 data-en="Blocked Account & Visa File" data-fr="Compte Bloqué & Dossier Visa" data-ar="الحساب البنكي المجمد وتأشيرة الدراسة">الحساب البنكي المجمد وتأشيرة الدراسة</h3>
+                <p data-en="Step-by-step administrative assistance for opening a blocked account (Sperrkonto) and preparing embassy visa documents." data-fr="Assistance administrative pour l'ouverture du compte bloqué (Sperrkonto) et le visa consulaire." data-ar="إرشاد دقيق لفتح الحساب البنكي المجمد (Sperrkonto) وإعداد ملف التأشيرة الدراسية لدى المصالح القنصلية الألمانية.">إرشاد دقيق لفتح الحساب البنكي المجمد (Sperrkonto) وإعداد ملف التأشيرة الدراسية لدى المصالح القنصلية الألمانية.</p>
+                <div class="card-tags">
+                    <span class="tag">Sperrkonto Setup</span>
+                    <span class="tag">Embassy Visa File</span>
+                    <span class="tag">Health Insurance</span>
+                </div>
             </div>
         </div>
-    </section>
-
-    <div class="cta-box">
-        <a href="#contact" class="btn-primary">احجز استشارتك المجانية لتجهيز ملفك الألماني</a>
+        <div class="bottom-action" data-aos="fade-up">
+            <a href="contact.html" class="btn-main" data-en="Book your consultation for Germany" data-fr="Réservez votre consultation" data-ar="احجز استشارتك لبدء ملف ألمانيا">احجز استشارتك لبدء ملف ألمانيا</a>
+        </div>
     </div>
 
+    <a href="https://wa.me/212661862506" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <footer><div class="container"><p>&copy; 2026 IKI CAMPUS. جميع الحقوق محفوظة.</p></div></footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, duration: 800 });
+        function toggleDark() {
+            document.documentElement.classList.toggle('dark-mode');
+            const isDark = document.documentElement.classList.contains('dark-mode');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+            document.getElementById('darkIcon').className = isDark ? 'fas fa-sun' : 'fas fa-moon';
+        }
+        function changeLanguage(lang) {
+            document.documentElement.setAttribute('lang', lang);
+            document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+            localStorage.setItem('selected_lang', lang);
+            document.querySelectorAll('[data-ar]').forEach(el => { el.innerHTML = el.getAttribute(`data-${lang}`); });
+        }
+        window.onload = () => {
+            if (localStorage.getItem('theme') === 'dark') { document.documentElement.classList.add('dark-mode'); document.getElementById('darkIcon').className = 'fas fa-sun'; }
+            const savedLang = localStorage.getItem('selected_lang');
+            if (savedLang) { document.getElementById('langSelect').value = savedLang; changeLanguage(savedLang); }
+        };
+    </script>
 </body>
 </html>
