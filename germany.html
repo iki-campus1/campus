@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IKI Campus - بوابتك الشاملة لدراسة اللغة والدراسة في ألمانيا</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.7;
+        }
+
+        /* الهيدر أو القسم الرئيسي */
+        .germany-hero {
+            padding: 80px 5%;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-bottom: 2px solid #3b82f6;
+            text-align: center;
+        }
+        .germany-hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+        .germany-hero h1 span {
+            color: #3b82f6;
+        }
+        .germany-hero p {
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+
+        /* شبكة المعاهد والامتحانات */
+        .institutes-section {
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .section-header h2 {
+            font-size: 2rem;
+            color: #ffffff;
+            font-weight: 700;
+        }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+        .institute-card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 30px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .institute-card:hover {
+            transform: translateY(-5px);
+            border-color: #3b82f6;
+        }
+        .institute-card h3 {
+            font-size: 1.4rem;
+            color: #3b82f6;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        .institute-card p {
+            color: #cbd5e1;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+        .badge-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .badge-list li {
+            background-color: rgba(59, 130, 246, 0.1);
+            color: #60a5fa;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: 1px solid rgba(59, 130, 246, 0.2);
+        }
+
+        /* زر الإجراء */
+        .cta-box {
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .btn-primary {
+            display: inline-block;
+            background-color: #3b82f6;
+            color: #ffffff;
+            padding: 14px 35px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: background-color 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 14px rgba(59, 130, 246, 0.4);
+        }
+        .btn-primary:hover {
+            background-color: #2563eb;
+        }
+
+        @media (max-width: 768px) {
+            .germany-hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- قسم مقدمة ألمانيا -->
+    <section class="germany-hero">
+        <h1>حقق حلمك وادرس في <span>ألمانيا</span> باحترافية</h1>
+        <p>نحن نرافقك خطوة بخطوة من إتقان اللغة الألمانية واجتياز الامتحانات الرسمية، وصولاً إلى القبول الجامعي في أقوى التخصصات الألمانية.</p>
+        <a href="#contact" class="btn-primary">ابدأ مسارك الآن</a>
+    </section>
+
+    <!-- قسم المعاهد والامتحانات المعتمدة -->
+    <section class="institutes-section">
+        <div class="section-header">
+            <h2>المعاهد والشهادات الرسمية المعترف بها في ألمانيا</h2>
+        </div>
+        
+        <div class="cards-grid">
+            <!-- معهد جوته -->
+            <div class="institute-card">
+                <h3>Goethe-Institut</h3>
+                <p>المرجع الأول عالمياً لتعلم اللغات وتقييمها. شهادات معهد جوته معترف بها بلا استثناء في جميع الجامعات والسارات الألمانية.</p>
+                <ul class="badge-list">
+                    <li>مستوى B1 / B2</li>
+                    <li>مستوى C1 (Hochschule)</li>
+                    <li>اعتراف دولي واسع</li>
+                </ul>
+            </div>
+
+            <!-- امتحانات ÖSD -->
+            <div class="institute-card">
+                <h3>ÖSD (Österreichisches Sprachdiplom Deutsch)</h3>
+                <p>دبلوم اللغة الألمانية النمساوي، وهو شهادة دولية معتمدة رسمياً ومكافئة تماماً لشهادات جوته ومعترف بها في المؤسسات الألمانية.</p>
+                <ul class="badge-list">
+                    <li>امتحانات مرنة</li>
+                    <li>معتمد في الجامعات</li>
+                    <li>شهادة معترف بها عالمياً</li>
+                </ul>
+            </div>
+
+            <!-- اختبار TestDaF -->
+            <div class="institute-card">
+                <h3>TestDaF & DSH</h3>
+                <p>الاختباران الأساسيان للطلاب الراغبين في متابعة دراستهم الجامعية باللغة الألمانية داخل ألمانيا، ويقيسان القدرات اللغوية الأكاديمية بدقة.</p>
+                <ul class="badge-list">
+                    <li>متطلبات القبول الجامعي</li>
+                    <li>تركيز أكاديمي</li>
+                    <li>مستويات TDN 3 إلى TDN 5</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="cta-box">
+        <a href="#contact" class="btn-primary">احجز استشارتك المجانية لتجهيز ملفك الألماني</a>
+    </div>
+
+</body>
+</html>

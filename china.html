@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IKI Campus - الدراسة في الصين واللغة الصينية</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.7;
+        }
+
+        /* الهيدر أو القسم الرئيسي */
+        .china-hero {
+            padding: 80px 5%;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-bottom: 2px solid #dc2626;
+            text-align: center;
+        }
+        .china-hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+        .china-hero h1 span {
+            color: #f87171;
+        }
+        .china-hero p {
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+
+        /* شبكة المعاهد والامتحانات */
+        .institutes-section {
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .section-header h2 {
+            font-size: 2rem;
+            color: #ffffff;
+            font-weight: 700;
+        }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+        .institute-card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 30px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .institute-card:hover {
+            transform: translateY(-5px);
+            border-color: #dc2626;
+        }
+        .institute-card h3 {
+            font-size: 1.4rem;
+            color: #f87171;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        .institute-card p {
+            color: #cbd5e1;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+        .badge-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .badge-list li {
+            background-color: rgba(220, 38, 38, 0.1);
+            color: #fca5a5;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: 1px solid rgba(220, 38, 38, 0.2);
+        }
+
+        /* زر الإجراء */
+        .cta-box {
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .btn-primary {
+            display: inline-block;
+            background-color: #dc2626;
+            color: #ffffff;
+            padding: 14px 35px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: background-color 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 14px rgba(220, 38, 38, 0.4);
+        }
+        .btn-primary:hover {
+            background-color: #b91c1c;
+        }
+
+        @media (max-width: 768px) {
+            .china-hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- قسم مقدمة الصين -->
+    <section class="china-hero">
+        <h1>حقق حلمك وادرس في <span>الصين</span> بقوة</h1>
+        <p>اكتشف فرص الدراسة في أرقى الجامعات الصينية، وتجهيز اختبارات الكفاءة اللغوية، والحصول على أقوى المنح الدراسية الممولة بالكامل.</p>
+        <a href="#contact" class="btn-primary">ابدأ مسارك الآن</a>
+    </section>
+
+    <!-- قسم المعاهد والامتحانات المعتمدة -->
+    <section class="institutes-section">
+        <div class="section-header">
+            <h2>شهادات واختبارات اللغة الصينية والقبول الجامعي</h2>
+        </div>
+        
+        <div class="cards-grid">
+            <!-- امتحان HSK -->
+            <div class="institute-card">
+                <h3>HSK (اختبار الكفاءة في اللغة الصينية)</h3>
+                <p>الاختبار الرسمي الدولي المعتمد لإثبات إتقان اللغة الصينية، وهو الشرط الأساسي للقبول في التخصصات الجامعية الصينية والحصول على المنح الدراسية.</p>
+                <ul class="badge-list">
+                    <li>مستوى HSK 4 / HSK 5</li>
+                    <li>معتمد دولياً وعالمياً</li>
+                    <li>مطلوب للتخصصات</li>
+                </ul>
+            </div>
+
+            <!-- امتحان HSKK -->
+            <div class="institute-card">
+                <h3>HSKK (الاختبار الشفوي)</h3>
+                <p>اختبار الكفاءة الشفوية للغة الصينية، يقيّم قدرتك على التحدث بطلاقة ويُطلب غالباً جنباً إلى جنب مع اختبار HSK للحصول على المنح الكبرى.</p>
+                <ul class="badge-list">
+                    <li>تقييم المحادثة بطلاقة</li>
+                    <li>مستوى مبتدئ ومتوسط ومتقدم</li>
+                    <li>مكمل لشهادة HSK</li>
+                </ul>
+            </div>
+
+            <!-- المنح والجامعات الصينية -->
+            <div class="institute-card">
+                <h3>CSC Scholarship & القبول الجامعي</h3>
+                <p>توجيه شامل للتقديم على المنحة الحكومية الصينية الشهيرة (CSC)، المنح المحلية للمقاطعات، والقبول المباشر في برامج الطب والهندسة باللغة الإنجليزية.</p>
+                <ul class="badge-list">
+                    <li>منحة CSC الممولة بالكامل</li>
+                    <li>تخصصات باللغة الإنجليزية</li>
+                    <li>مواكبة ملف التأشيرة X1 / X2</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="cta-box">
+        <a href="#contact" class="btn-primary">احجز استشارتك لبدء ملف الصين</a>
+    </div>
+
+</body>
+</html>

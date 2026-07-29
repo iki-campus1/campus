@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IKI Campus - الدراسة في فرنسا واللغة الفرنسية</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.7;
+        }
+
+        /* الهيدر أو القسم الرئيسي */
+        .france-hero {
+            padding: 80px 5%;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-bottom: 2px solid #3b82f6;
+            text-align: center;
+        }
+        .france-hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+        .france-hero h1 span {
+            color: #60a5fa;
+        }
+        .france-hero p {
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+
+        /* شبكة المعاهد والامتحانات */
+        .institutes-section {
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .section-header h2 {
+            font-size: 2rem;
+            color: #ffffff;
+            font-weight: 700;
+        }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+        .institute-card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 30px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .institute-card:hover {
+            transform: translateY(-5px);
+            border-color: #3b82f6;
+        }
+        .institute-card h3 {
+            font-size: 1.4rem;
+            color: #60a5fa;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        .institute-card p {
+            color: #cbd5e1;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+        .badge-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .badge-list li {
+            background-color: rgba(59, 130, 246, 0.1);
+            color: #93c5fd;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: 1px solid rgba(59, 130, 246, 0.2);
+        }
+
+        /* زر الإجراء */
+        .cta-box {
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .btn-primary {
+            display: inline-block;
+            background-color: #3b82f6;
+            color: #ffffff;
+            padding: 14px 35px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: background-color 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 14px rgba(59, 130, 246, 0.4);
+        }
+        .btn-primary:hover {
+            background-color: #2563eb;
+        }
+
+        @media (max-width: 768px) {
+            .france-hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- قسم مقدمة فرنسا -->
+    <section class="france-hero">
+        <h1>حقق حلمك وادرس في <span>فرنسا</span> باحترافية</h1>
+        <p>نواكبك في اجتياز اختبارات الكفاءة اللغوية الفرنسية، إعداد ملف منصة Campus France، والقبول في الجامعات الحكومية الفرنسية.</p>
+        <a href="#contact" class="btn-primary">ابدأ مسارك الآن</a>
+    </section>
+
+    <!-- قسم المعاهد والامتحانات المعتمدة -->
+    <section class="institutes-section">
+        <div class="section-header">
+            <h2>شهادات واختبارات اللغة الفرنسية المعترف بها في فرنسا</h2>
+        </div>
+        
+        <div class="cards-grid">
+            <!-- اختبار DELF / DALF -->
+            <div class="institute-card">
+                <h3>DELF & DALF</h3>
+                <p>دبلومات الدراسات في اللغة الفرنسية (DELF) والشهادة المعمقة (DALF)، وهي دبلومات رسمية تصدرها وزارة التربية الوطنية الفرنسية بصلاحية مدى الحياة.</p>
+                <ul class="badge-list">
+                    <li>مستويات B2 / C1</li>
+                    <li>صلاحية مدى الحياة</li>
+                    <li>معتمد في الجامعات</li>
+                </ul>
+            </div>
+
+            <!-- اختبار TCF -->
+            <div class="institute-card">
+                <h3>TCF (اختبار المعرفة اللغوية)</h3>
+                <p>الاختبار الرسمي لتقييم الكفاءة اللغوية المعتمد من طرف الإتحاد الأوروبي و France Education International، وهو مطلوب أساسي لمنصة Campus France.</p>
+                <ul class="badge-list">
+                    <li>TCF TP / TCF DAP</li>
+                    <li>مطلوب لـ Campus France</li>
+                    <li>نتيجة سريعة وموثوقة</li>
+                </ul>
+            </div>
+
+            <!-- منصة Campus France والجامعات -->
+            <div class="institute-card">
+                <h3>Études en France & Post-Bac</h3>
+                <p>مواكبة دقيقة واحترافية لتعبئة ملف الترشح عبر منصة Études en France، كتابة الدافع الشخصي (Lettre de motivation)، وإجراءات التأشيرة الدراسية.</p>
+                <ul class="badge-list">
+                    <li>منصة كامبوس فرانس</li>
+                    <li>توجيه المقابلة البيداغوجية</li>
+                    <li>تأشيرة الدراسة Etudiant</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="cta-box">
+        <a href="#contact" class="btn-primary">احجز استشارتك لبدء ملف فرنسا</a>
+    </div>
+
+</body>
+</html>

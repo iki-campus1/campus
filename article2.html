@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html-root">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="IKI CAMPUS - الدليل الشامل للحصول على Ausbildung (التكوين المهني) في ألمانيا خطوة بخطوة.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "IKI CAMPUS",
+      "url": "https://github.com/iki-campus",
+      "telephone": "+212661862506",
+      "email": "ikipas@outlook.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Fez",
+        "addressCountry": "MA"
+      }
+    }
+    </script>
+
+    <title>IKI CAMPUS | الدليل الشامل للحصول على Ausbildung في ألمانيا</title>
+    
+    <!-- Google Fonts: Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #0f172a;
+            --secondary-color: #2563eb;
+            --accent-color: #f59e0b;
+            --bg-color: #f8fafc;
+            --text-color: #334155;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+        }
+
+        .dark-mode {
+            --primary-color: #f8fafc;
+            --secondary-color: #3b82f6;
+            --accent-color: #fbbf24;
+            --bg-color: #0f172a;
+            --text-color: #cbd5e1;
+            --card-bg: #1e293b;
+            --border-color: #334155;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Top Bar - Mobile Optimized */
+        .top-bar {
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 6px 0;
+            font-size: 0.8rem;
+        }
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+        .top-bar a, .top-bar span {
+            color: #fff;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        .top-bar a:hover { color: var(--accent-color); }
+
+        /* Header - Mobile Optimized */
+        header {
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 10px 0;
+        }
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        /* Logo Styling */
+        .logo-box {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+        .logo-box img {
+            height: 35px;
+            width: auto;
+        }
+        .logo-box span {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--secondary-color);
+        }
+        
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .lang-select {
+            background-color: var(--card-bg);
+            color: var(--text-color);
+            border: 1px solid var(--border-color);
+            padding: 5px 6px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+
+        .btn-primary {
+            background-color: var(--secondary-color);
+            color: #fff;
+            padding: 7px 12px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+            font-size: 0.85rem;
+            white-space: nowrap;
+        }
+        .btn-primary:hover { background-color: #1d4ed8; }
+        
+        .icon-btn {
+            background: none;
+            border: 1px solid var(--border-color);
+            color: var(--text-color);
+            padding: 6px 9px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+
+        /* Hero Section - Mobile Optimized */
+        .hero {
+            padding: 45px 0;
+            background: linear-gradient(rgba(15, 23, 42, 0.9), rgba(37, 99, 235, 0.9)), url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: #fff;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .hero p {
+            font-size: 0.95rem;
+            max-width: 100%;
+            margin: 0 auto;
+            opacity: 0.95;
+            padding: 0 5px;
+        }
+
+        /* Guide Section */
+        .guide-section {
+            padding: 40px 0;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .section-header h2 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        .guide-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .guide-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 22px 18px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            position: relative;
+            overflow: hidden;
+        }
+        .guide-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 4px;
+            height: 100%;
+            background-color: var(--secondary-color);
+        }
+        html[dir="ltr"] .guide-card::before {
+            right: auto;
+            left: 0;
+        }
+        .guide-icon {
+            font-size: 1.8rem;
+            color: var(--secondary-color);
+            margin-bottom: 12px;
+        }
+        .guide-card h3 {
+            font-size: 1.15rem;
+            color: var(--primary-color);
+            margin-bottom: 12px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+        .guide-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        .guide-card ul li {
+            margin-bottom: 10px;
+            position: relative;
+            padding-right: 20px;
+            font-size: 0.9rem;
+        }
+        html[dir="ltr"] .guide-card ul li {
+            padding-right: 0;
+            padding-left: 20px;
+        }
+        .guide-card ul li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            color: var(--accent-color);
+            position: absolute;
+            right: 0;
+            top: 2px;
+            font-size: 0.8rem;
+        }
+        html[dir="ltr"] .guide-card ul li::before {
+            right: auto;
+            left: 0;
+        }
+        .guide-card ul li strong {
+            color: var(--primary-color);
+        }
+
+        /* Floating WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background-color: #25d366;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.6rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+            z-index: 100;
+            text-decoration: none;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--card-bg);
+            border-top: 1px solid var(--border-color);
+            padding: 25px 0;
+            text-align: center;
+        }
+        footer p {
+            color: var(--text-color);
+            font-size: 0.85rem;
+            margin-top: 5px;
+        }
+
+        /* Media Queries for Larger Screens */
+        @media (min-width: 768px) {
+            .container { width: 90%; }
+            .top-bar { font-size: 0.9rem; }
+            header { padding: 12px 0; }
+            .logo-box img { height: 42px; }
+            .logo-box span { font-size: 1.4rem; }
+            .header-actions { gap: 15px; }
+            .lang-select { padding: 6px 10px; font-size: 0.95rem; }
+            .btn-primary { padding: 8px 16px; font-size: 0.95rem; }
+            .hero { padding: 60px 0; }
+            .hero h1 { font-size: 2.3rem; }
+            .hero p { font-size: 1.1rem; }
+            .guide-section { padding: 60px 0; }
+            .section-header h2 { font-size: 2rem; }
+            .guide-grid { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+            .guide-card { padding: 30px; }
+            .whatsapp-float { bottom: 30px; left: 30px; width: 55px; height: 55px; font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body id="body-content">
+
+    <!-- شريط التواصل العلوي -->
+    <div class="top-bar">
+        <div class="container">
+            <div>
+                <a href="tel:+212661862506"><i class="fas fa-phone-alt"></i> +212 661 862 506</a>
+            </div>
+            <div>
+                <span data-en="IKI CAMPUS | Germany" data-fr="IKI CAMPUS | Allemagne" data-ar="IKI CAMPUS | ألمانيا">IKI CAMPUS | ألمانيا</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- الهيدر -->
+    <header>
+        <div class="container">
+            <!-- مكان اللوجو (قم بوضع ملف logo.png في نفس المجلد) -->
+            <a href="#" class="logo-box">
+                <img src="logo.png" alt="IKI CAMPUS" onerror="this.style.display='none'">
+                <span>IKI CAMPUS</span>
+            </a>
+
+            <div class="header-actions">
+                <!-- اختيار اللغة -->
+                <select id="langSelect" class="lang-select" onchange="changeLanguage(this.value)">
+                    <option value="ar">العربية</option>
+                    <option value="fr">Français</option>
+                    <option value="en">English</option>
+                </select>
+
+                <!-- زر الوضع الداكن -->
+                <button class="icon-btn" onclick="toggleDark()" aria-label="تغيير المظهر">
+                    <i class="fas fa-moon" id="darkIcon"></i>
+                </button>
+
+                <!-- زر التواصل -->
+                <a href="https://wa.me/212661862506" class="btn-primary" target="_blank" data-en="Chat" data-fr="Contact" data-ar="واتساب">واتساب</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- الواجهة الرئيسية -->
+    <section class="hero" data-aos="fade-in">
+        <div class="container">
+            <h1 data-en="Complete Guide to Ausbildung in Germany" data-fr="Guide complet de l'Ausbildung en Allemagne" data-ar="الدليل الشامل للحصول على Ausbildung في ألمانيا">الدليل الشامل للحصول على Ausbildung في ألمانيا</h1>
+            <p data-en="Step-by-step roadmap to secure your professional training contract and visa in Germany." data-fr="Feuille de route étape par étape pour sécuriser votre contrat de formation en Allemagne." data-ar="خطوات عملية ومضبوطة للحصول على عقد التكوين المهني وتأشيرة السفر إلى ألمانيا.">خطوات عملية ومضبوطة للحصول على عقد التكوين المهني وتأشيرة السفر إلى ألمانيا.</p>
+        </div>
+    </section>
+
+    <!-- محتوى الدليل -->
+    <section class="guide-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 data-en="Steps to Secure Your Ausbildung" data-fr="Étapes pour réussir votre Ausbildung" data-ar="خطوات الحصول على التكوين المهني">خطوات الحصول على التكوين المهني</h2>
+            </div>
+
+            <div class="guide-grid">
+                
+                <!-- 1. الشروط الأساسية -->
+                <div class="guide-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-passport guide-icon"></i>
+                    <h3 data-en="1. Basic Requirements" data-fr="1. Conditions de base" data-ar="1. الشروط الأساسية">1. الشروط الأساسية</h3>
+                    <ul>
+                        <li data-en="<strong>Education:</strong> High school diploma (Baccalaureate) or intermediate school certificate depending on the specialty." data-fr="<strong>Éducation:</strong> Diplôme d'études secondaires selon la spécialité." data-ar="<strong>المستوى الدراسي:</strong> شهادة البكالوريا أو شهادة الإعدادي/الثانوي حسب التخصص المطلوب."><strong>المستوى الدراسي:</strong> شهادة البكالوريا أو شهادة الإعدادي/الثانوي حسب التخصص المطلوب.</li>
+                        <li data-en="<strong>Age:</strong> No strict upper age limit, but acceptance is easier for younger applicants." data-fr="<strong>Âge:</strong> Pas de limite d'âge stricte, mais plus facile pour les jeunes." data-ar="<strong>السن:</strong> لا توجد غالباً صياغة عمرية صارمة، ولكن يفضل الفئات الشبابية."><strong>السن:</strong> لا توجد غالباً صياغة عمرية صارمة، ولكن يفضل الفئات الشبابية.</li>
+                    </ul>
+                </div>
+
+                <!-- 2. المستوى اللغوي -->
+                <div class="guide-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-language guide-icon"></i>
+                    <h3 data-en="2. Language Proficiency" data-fr="2. Niveau de langue" data-ar="2. المستوى اللغوي المطلوبة">2. المستوى اللغوي المطلوبة</h3>
+                    <ul>
+                        <li data-en="<strong>German Language:</strong> Mandatory certificate of level <strong>B2</strong> (sometimes B1 for specific sectors like nursing)." data-fr="<strong>Langue allemande:</strong> Certificat obligatoire de niveau <strong>B2</strong> (parfois B1)." data-ar="<strong>اللغة الألمانية:</strong> ضرورة الحصول على شهادة مستوى <strong>B2</strong> (وفي بعض القطاعات كالتمريض يقبل B1 أحياناً)."><strong>اللغة الألمانية:</strong> ضرورة الحصول على شهادة مستوى <strong>B2</strong> (وفي بعض القطاعات كالتمريض يقبل B1 أحياناً).</li>
+                        <li data-en="Approved certificates: Goethe, ÖSD, Telc, or TestDaF." data-fr="Certificats approuvés : Goethe, ÖSD, Telc." data-ar="الشهادات المعتمدة: Goethe أو ÖSD أو Telc.">الشهادات المعتمدة: Goethe أو ÖSD أو Telc.</li>
+                    </ul>
+                </div>
+
+                <!-- 3. البحث والتقديم -->
+                <div class="guide-card" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-search-job guide-icon"></i>
+                    <h3 data-en="3. Search & Application" data-fr="3. Recherche et candidature" data-ar="3. البحث والتقديم على العروض">3. البحث والتقديم على العروض</h3>
+                    <ul>
+                        <li data-en="Use official platforms like <strong>Ausbildung.de</strong> and <strong>arbeitsagentur.de</strong>." data-fr="Utiliser les plateformes officielles comme <strong>Ausbildung.de</strong>." data-ar="استخدام منصات البحث الرسمية مثل <strong>Ausbildung.de</strong> و <strong>arbeitsagentur.de</strong>.">استخدام منصات البحث الرسمية مثل <strong>Ausbildung.de</strong> و <strong>arbeitsagentur.de</strong>.</li>
+                        <li data-en="Prepare a professional German CV (Lebenslauf) and a strong Cover Letter (Anschreiben)." data-fr="Préparer un CV allemand professionnel et une lettre de motivation." data-ar="إعداد سيرة ذاتية ألمانية احترافية (Lebenslauf) ورسالة تحفيزية دقيقة (Anschreiben).">إعداد سيرة ذاتية ألمانية احترافية (Lebenslauf) ورسالة تحفيزية دقيقة (Anschreiben).</li>
+                    </ul>
+                </div>
+
+                <!-- 4. العقد وتأشيرة السفر -->
+                <div class="guide-card" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fas fa-file-contract guide-icon"></i>
+                    <h3 data-en="4. Contract & Visa (Ausbildungsvisa)" data-fr="4. Contrat et Visa" data-ar="4. العقد وتأشيرة السفر">4. العقد وتأشيرة السفر</h3>
+                    <ul>
+                        <li data-en="Sign the official training contract (Ausbildungsvertrag) which includes your monthly salary (Ausbildungsvergütung)." data-fr="Signer le contrat de formation officiel incluant votre salaire mensuel." data-ar="توقيع عقد التكوين المهني الرسمي (Ausbildungsvertrag) الذي يوضح الراتب الشهري (Ausbildungsvergütung).">توقيع عقد التكوين المهني الرسمي (Ausbildungsvertrag) الذي يوضح الراتب الشهري (Ausbildungsvergütung).</li>
+                        <li data-en="Apply for the vocational training visa at the German embassy with proof of housing and financial self-sufficiency." data-fr="Demander le visa de formation professionnelle à l'ambassade." data-ar="دفع ملف التأشيرة (Visa § 16a) في السفارة الألمانية مع إثبات السكن والكفاية المالية.">دفع ملف التأشيرة (Visa § 16a) في السفارة الألمانية مع إثبات السكن والكفاية المالية.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- زر الواتساب العائم -->
+    <a href="https://wa.me/212661862506" class="whatsapp-float" target="_blank" aria-label="واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="container">
+            <p style="font-weight: 700; color: var(--primary-color);">IKI CAMPUS</p>
+            <p data-en="&copy; 2026 All rights reserved." data-fr="&copy; 2026 Tous droits réservés." data-ar="&copy; 2026 جميع الحقوق محفوظة.">&copy; 2026 جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, duration: 800 });
+
+        // تفعيل الوضع الداكن
+        function toggleDark() {
+            document.documentElement.classList.toggle('dark-mode');
+            const isDark = document.documentElement.classList.contains('dark-mode');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+            document.getElementById('darkIcon').className = isDark ? 'fas fa-sun' : 'fas fa-moon';
+        }
+
+        // دالة تغيير اللغة ديناميكياً
+        function changeLanguage(lang) {
+            const htmlRoot = document.documentElement;
+            htmlRoot.setAttribute('lang', lang);
+            htmlRoot.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+            localStorage.setItem('selected_lang', lang);
+
+            document.querySelectorAll('[data-ar]').forEach(el => {
+                el.innerHTML = el.getAttribute(`data-${lang}`);
+            });
+        }
+
+        // التحقق من الحفظ عند تحميل الصفحة
+        window.onload = () => {
+            if (localStorage.getItem('theme') === 'dark') {
+                document.documentElement.classList.add('dark-mode');
+                document.getElementById('darkIcon').className = 'fas fa-sun';
+            }
+            const savedLang = localStorage.getItem('selected_lang');
+            if (savedLang) {
+                document.getElementById('langSelect').value = savedLang;
+                changeLanguage(savedLang);
+            }
+        };
+    </script>
+</body>
+</html>

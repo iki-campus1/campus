@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IKI Campus - الخدمات</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.7;
+        }
+
+        /* شريط التنقل العلوي واللوغو */
+        .main-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background-color: #1e293b;
+            border-bottom: 1px solid #334155;
+        }
+        .site-logo a {
+            text-decoration: none;
+            display: inline-block;
+        }
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #ffffff;
+            letter-spacing: -0.5px;
+        }
+        .logo-text span {
+            color: #3b82f6;
+            font-weight: 600;
+        }
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+        .nav-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover {
+            color: #ffffff;
+        }
+
+        /* الهيدر */
+        .services-hero {
+            padding: 80px 5%;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-bottom: 2px solid #3b82f6;
+            text-align: center;
+        }
+        .services-hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+        .services-hero h1 span {
+            color: #3b82f6;
+        }
+        .services-hero p {
+            max-width: 700px;
+            margin: 0 auto;
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+
+        /* شبكة الخدمات */
+        .services-section {
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 30px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #3b82f6;
+        }
+        .card h3 {
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        .card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .cta-box {
+            text-align: center;
+            padding: 40px 20px 60px 20px;
+        }
+        .btn-primary {
+            display: inline-block;
+            background-color: #3b82f6;
+            color: #ffffff;
+            padding: 14px 35px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: background-color 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 14px rgba(59, 130, 246, 0.4);
+        }
+        .btn-primary:hover {
+            background-color: #2563eb;
+        }
+
+        @media (max-width: 768px) {
+            .services-hero h1 {
+                font-size: 2rem;
+            }
+            .main-header {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- شريط التنقل العلوي مع اللوغو -->
+    <header class="main-header">
+        <div class="site-logo">
+            <a href="index.html">
+                <span class="logo-text">IKI <span>CAMPUS</span></span>
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="destinations.html">الوجهات</a></li>
+            <li><a href="languages.html">اللغات</a></li>
+            <li><a href="services.html">الخدمات</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+    </header>
+
+    <!-- الهيدر -->
+    <section class="services-hero">
+        <h1>خدماتنا <span>الأكاديمية والمهنية</span></h1>
+        <p>نواكب خطوتك نحو المستقبل ونقدم لك الدعم الشامل لتحقيق أهدافك في الدراسة بالخارج.</p>
+    </section>
+
+    <!-- قسم شبكة الخدمات -->
+    <div class="services-section">
+        <div class="grid">
+            <div class="card">
+                <div class="card-icon">🎓</div>
+                <h3>المواكبة والتسجيل الجامعي</h3>
+                <p>متابعة دقيقة لعمليات التسجيل في الجامعات العالمية وبرامج التكوين المهني (Ausbildung) لضمان قبولك.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">✈️</div>
+                <h3>إعداد ملفات التأشيرة</h3>
+                <p>توجيه احترافي وتجهيز شامل لكافة الوثائق والمستندات المطلوبة لملف التأشيرة الدراسية أو المهنية.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🗣️</div>
+                <h3>التوجيه والدعم اللغوي</h3>
+                <p>إرشادك لاختيار واجتياز اختبارات الكفاءة اللغوية المعتمدة (الألمانية، الفرنسية، الإنجليزية، وغيرها).</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📋</div>
+                <h3>إعداد السيرة الذاتية (CV)</h3>
+                <p>تصميم وصياغة سيرة ذاتية احترافية متوافقة مع المعايير الدولية المعمول بها في الخارج.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">💡</div>
+                <h3>استشارات شخصية</h3>
+                <p>جلسات استشارية فردية لمناقشة وضعك الأكاديمي واختيار الوجهة والمسار الأمسب لطموحاتك.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📁</div>
+                <h3>إدارة الملفات الإدارية</h3>
+                <p>تتبع وتنسيق مختلف الوثائق والنتائج والإجراءات الإدارية الخاصة بالمرشحين والطلاب.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="cta-box">
+        <a href="contact.html" class="btn-primary">ابدأ مسارك معنا اليوم</a>
+    </div>
+
+</body>
+</html>

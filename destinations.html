@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IKI Campus - الوجهات المتاحة</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.7;
+        }
+
+        .hero {
+            padding: 80px 5%;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-bottom: 2px solid #3b82f6;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+        .hero span {
+            color: #3b82f6;
+        }
+
+        .destinations-section {
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #3b82f6;
+        }
+        .card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        .card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #3b82f6;
+            color: #ffffff;
+            padding: 10px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.2s;
+        }
+        .btn:hover {
+            background-color: #2563eb;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>استكشف <span>وجهاتنا</span> الدراسية</h1>
+        <p>اختر الدولة التي تناسب طموحك الأكاديمي والمهني.</p>
+    </section>
+
+    <div class="destinations-section">
+        <div class="grid">
+            <div class="card">
+                <h3>ألمانيا</h3>
+                <p>فرص للتعليم العالي وبرامج التكوين المهني في أقوى التخصصات.</p>
+                <a href="germany.html" class="btn">اكتشف ألمانيا</a>
+            </div>
+            <div class="card">
+                <h3>إيطاليا</h3>
+                <p>جودة تعليمية عالية وتسهيلات في المنح الدراسية.</p>
+                <a href="italy.html" class="btn">اكتشف إيطاليا</a>
+            </div>
+            <div class="card">
+                <h3>إسبانيا</h3>
+                <p>وجهة ممتازة لتعلم اللغة والالتحاق بالجامعات الحكومية.</p>
+                <a href="spain.html" class="btn">اكتشف إسبانيا</a>
+            </div>
+            <div class="card">
+                <h3>فرنسا</h3>
+                <p>تكامل دراسي وبرامج دعم للطلاب الدوليين والباحثين.</p>
+                <a href="france.html" class="btn">اكتشف فرنسا</a>
+            </div>
+            <div class="card">
+                <h3>تركيا</h3>
+                <p>جسر بين الشرق والغرب، بتعليم يجمع بين الجودة والتكلفة المناسبة.</p>
+                <a href="turkey.html" class="btn">اكتشف تركيا</a>
+            </div>
+            <div class="card">
+                <h3>الصين</h3>
+                <p>اقتحم المستقبل بتعليم تكنولوجي متطور ومنح دراسية ممولة.</p>
+                <a href="china.html" class="btn">اكتشف الصين</a>
+            </div>
+            <div class="card">
+                <h3>كندا</h3>
+                <p>آفاق واسعة للهجرة والدراسة في نظام تعليمي عالمي معترف به.</p>
+                <a href="canada.html" class="btn">اكتشف كندا</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

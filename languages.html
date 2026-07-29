@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IKI Campus - اللغات والامتحانات الدولية</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.7;
+        }
+
+        /* تصميم شريط التنقل العلوي واللوغو */
+        .main-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background-color: #1e293b;
+            border-bottom: 1px solid #334155;
+        }
+        .site-logo a {
+            text-decoration: none;
+            display: inline-block;
+        }
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #ffffff;
+            letter-spacing: -0.5px;
+        }
+        .logo-text span {
+            color: #3b82f6;
+            font-weight: 600;
+        }
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+        .nav-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover {
+            color: #ffffff;
+        }
+
+        /* الهيدر أو القسم الرئيسي */
+        .languages-hero {
+            padding: 80px 5%;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-bottom: 2px solid #10b981;
+            text-align: center;
+        }
+        .languages-hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+        .languages-hero h1 span {
+            color: #34d399;
+        }
+        .languages-hero p {
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+
+        /* شبكة اللغات والامتحانات */
+        .languages-section {
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .section-header h2 {
+            font-size: 2rem;
+            color: #ffffff;
+            font-weight: 700;
+        }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+        .language-card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 30px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .language-card:hover {
+            transform: translateY(-5px);
+            border-color: #10b981;
+        }
+        .language-card h3 {
+            font-size: 1.4rem;
+            color: #34d399;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        .language-card p {
+            color: #cbd5e1;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+        .badge-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .badge-list li {
+            background-color: rgba(16, 185, 129, 0.1);
+            color: #6ee7b7;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: 1px solid rgba(16, 185, 129, 0.2);
+        }
+
+        /* زر الإجراء */
+        .cta-box {
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .btn-primary {
+            display: inline-block;
+            background-color: #10b981;
+            color: #0f172a;
+            padding: 14px 35px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: background-color 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 14px rgba(16, 185, 129, 0.4);
+        }
+        .btn-primary:hover {
+            background-color: #059669;
+            color: #ffffff;
+        }
+
+        @media (max-width: 768px) {
+            .languages-hero h1 {
+                font-size: 2rem;
+            }
+            .main-header {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- شريط التنقل العلوي مع اللوغو -->
+    <header class="main-header">
+        <div class="site-logo">
+            <a href="index.html">
+                <span class="logo-text">IKI <span>CAMPUS</span></span>
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="destinations.html">الوجهات</a></li>
+            <li><a href="languages.html">اللغات</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+    </header>
+
+    <!-- قسم مقدمة اللغات -->
+    <section class="languages-hero">
+        <h1>أتقن لغتك واجتاز <span>الامتحانات الدولية</span> باحترافية</h1>
+        <p>نقدم لك دليلاً شاملًا ودعمًا مكثفًا لاجتياز اختبارات الكفاءة اللغوية العالمية المعتمدة للقبول الجامعي والهجرة.</p>
+        <a href="contact.html" class="btn-primary">احجز استشارتك اللغوية</a>
+    </section>
+
+    <!-- شبكة اللغات والشهادات -->
+    <section class="languages-section">
+        <div class="section-header">
+            <h2>الشهادات والاختبارات المعتمدة حسب اللغات</h2>
+        </div>
+        
+        <div class="cards-grid">
+            <!-- الألمانية -->
+            <div class="language-card">
+                <h3>اللغة الألمانية (Deutsch)</h3>
+                <p>الشهادات الرسمية المطلوبة للدراسة والتكوين المهني (Ausbildung) والعمل في ألمانيا.</p>
+                <ul class="badge-list">
+                    <li>ÖSD / Goethe (B1 / B2)</li>
+                    <li>TestDaf</li>
+                    <li>Telc</li>
+                </ul>
+            </div>
+
+            <!-- الفرنسية -->
+            <div class="language-card">
+                <h3>اللغة الفرنسية (Français)</h3>
+                <p>الاختبارات الأساسية للترشح لمنصات الجامعات الفرنسية وإجراءات الهجرة وكندا.</p>
+                <ul class="badge-list">
+                    <li>TCF / TCF Canada / DAP</li>
+                    <li>DELF / DALF (B2 / C1)</li>
+                    <li>TEF Canada</li>
+                </ul>
+            </div>
+
+            <!-- الإنجليزية -->
+            <div class="language-card">
+                <h3>اللغة الإنجليزية (English)</h3>
+                <p>البوابة العالمية للدراسة في أقوى الجامعات الناطقة بالإنجليزية والهجرة الدولية.</p>
+                <ul class="badge-list">
+                    <li>IELTS Academic</li>
+                    <li>TOEFL iBT</li>
+                    <li>CELPIP</li>
+                </ul>
+            </div>
+
+            <!-- الإسبانية -->
+            <div class="language-card">
+                <h3>اللغة الإسبانية (Español)</h3>
+                <p>الدبلومات الرسمية المعترف بها من معهد سيرفانتس للالتحاق بالجامعات الإسبانية.</p>
+                <ul class="badge-list">
+                    <li>DELE (B1 / B2)</li>
+                    <li>SIELE (رقمي وسريع)</li>
+                </ul>
+            </div>
+
+            <!-- التركية -->
+            <div class="language-card">
+                <h3>اللغة التركية (Türkçe)</h3>
+                <p>شهادات الكفاءة لإثبات إتقان اللغة للبرامج التركية في الجامعات الحكومية والخاصة.</p>
+                <ul class="badge-list">
+                    <li>TÖMER (مستوى B2 / C1)</li>
+                </ul>
+            </div>
+
+            <!-- الصينية -->
+            <div class="language-card">
+                <h3>اللغة الصينية (中文)</h3>
+                <p>الاختبارات الدولية المطلوبة للحصول على المنح الدراسية الكبرى في الصين (CSC).</p>
+                <ul class="badge-list">
+                    <li>HSK (المستوى 4 / 5)</li>
+                    <li>HSKK (الشفوي)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="cta-box">
+        <a href="contact.html" class="btn-primary">تواصل معنا لاختيار مسارك اللغوي المناسب</a>
+    </div>
+
+</body>
+</html>

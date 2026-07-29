@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IKI Campus - الدراسة في تركيا واللغة التركية</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.7;
+        }
+
+        /* الهيدر أو القسم الرئيسي */
+        .turkey-hero {
+            padding: 80px 5%;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-bottom: 2px solid #ef4444;
+            text-align: center;
+        }
+        .turkey-hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+        .turkey-hero h1 span {
+            color: #ef4444;
+        }
+        .turkey-hero p {
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+
+        /* شبكة المعاهد والامتحانات */
+        .institutes-section {
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .section-header h2 {
+            font-size: 2rem;
+            color: #ffffff;
+            font-weight: 700;
+        }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+        .institute-card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 30px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .institute-card:hover {
+            transform: translateY(-5px);
+            border-color: #ef4444;
+        }
+        .institute-card h3 {
+            font-size: 1.4rem;
+            color: #ef4444;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        .institute-card p {
+            color: #cbd5e1;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+        .badge-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .badge-list li {
+            background-color: rgba(239, 68, 68, 0.1);
+            color: #fca5a5;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: 1px solid rgba(239, 68, 68, 0.2);
+        }
+
+        /* زر الإجراء */
+        .cta-box {
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .btn-primary {
+            display: inline-block;
+            background-color: #ef4444;
+            color: #ffffff;
+            padding: 14px 35px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: background-color 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 14px rgba(239, 68, 68, 0.4);
+        }
+        .btn-primary:hover {
+            background-color: #dc2626;
+        }
+
+        @media (max-width: 768px) {
+            .turkey-hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- قسم مقدمة تركيا -->
+    <section class="turkey-hero">
+        <h1>حقق حلمك وادرس في <span>تركيا</span> باحترافية</h1>
+        <p>نرافقك للالتحاق بأفضل الجامعات التركية الحكومية والخاصة، مع التجهيز لاختبارات اللغة والقبول الجامعي وإجراءات الإقامة الدراسية.</p>
+        <a href="#contact" class="btn-primary">ابدأ مسارك الآن</a>
+    </section>
+
+    <!-- قسم المعاهد والامتحانات المعتمدة -->
+    <section class="institutes-section">
+        <div class="section-header">
+            <h2>شهادات واختبارات القبول المعتمدة في تركيا</h2>
+        </div>
+        
+        <div class="cards-grid">
+            <!-- معهد TÖMER -->
+            <div class="institute-card">
+                <h3>TÖMER (شهادة الكفاءة التركية)</h3>
+                <p>مركز تعليم اللغة التركية التابع للجامعات الحكومية. شهادة TÖMER هي المؤهل الرسمي المعترف به لإثبات إتقان اللغة للطلاب الراغبين بالدراسة بالتركية.</p>
+                <ul class="badge-list">
+                    <li>مستويات B2 / C1</li>
+                    <li>معتمد في جميع الجامعات</li>
+                    <li>مركز لغوي رسمي</li>
+                </ul>
+            </div>
+
+            <!-- اختبار TR-YÖS -->
+            <div class="institute-card">
+                <h3>TR-YÖS (امتحان الطلاب الأجانب)</h3>
+                <p>الاختبار المركزي للقبول في الجامعات الحكومية التركية، يقيس قدرات التفكير الرياضي والمنطقي للطلاب الدوليين للحصول على مقاعد ممتازة.</p>
+                <ul class="badge-list">
+                    <li>اختبار حكومي موحد</li>
+                    <li>تخصصات الطب والهندسة</li>
+                    <li>قبول جامعي مباشر</li>
+                </ul>
+            </div>
+
+            <!-- الجامعات والمنحة التركية -->
+            <div class="institute-card">
+                <h3>Türkiye Bursları & القبول الخاص</h3>
+                <p>مواكبة كاملة للترشح للمنحة التركية الحكومية (Türkiye Bursları)، وتوفير قبولات مباشرة بدون معقدات في أرقى الجامعات الخاصة.</p>
+                <ul class="badge-list">
+                    <li>تجهيز ملف المنحة</li>
+                    <li>قبولات مباشرة بالإنجليزية</li>
+                    <li>تعديل الشهادات (Denklik)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="cta-box">
+        <a href="#contact" class="btn-primary">احجز استشارتك لبدء ملف تركيا</a>
+    </div>
+
+</body>
+</html>
